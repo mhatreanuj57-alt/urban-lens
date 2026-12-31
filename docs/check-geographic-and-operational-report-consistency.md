@@ -17,3 +17,9 @@ Review grouping and confirm both source records remain traceable even when shown
 Use similar road images with widely separated synthetic locations.
 
 Compare grouping decisions with the nearby pair. Record any grouping based solely on visual similarity.
+
+## Reconcile map and queue filters
+
+Apply equivalent status and date filters to the map and operations list on a fixed fixture set.
+
+Compare unique report IDs rather than marker count because one symbol can represent several reports.
