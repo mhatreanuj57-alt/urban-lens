@@ -17,3 +17,9 @@ Compare the linked storage object against the original file. Avoid publishing te
 With a local worker available, record the report state before submission and after processing.
 
 Match worker activity to the report identifier to separate queue delay from detection time.
+
+## Exercise video ingestion
+
+Submit a short staged clip showing one persistent defect in a test environment.
+
+Compare the resulting report with the clip. Repeated frames should not inflate the number of citizen submissions.
