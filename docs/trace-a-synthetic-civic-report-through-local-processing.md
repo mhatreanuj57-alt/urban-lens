@@ -23,3 +23,9 @@ Match worker activity to the report identifier to separate queue delay from dete
 Submit a short staged clip showing one persistent defect in a test environment.
 
 Compare the resulting report with the clip. Repeated frames should not inflate the number of citizen submissions.
+
+## Inspect failed processing
+
+Use a deliberately unreadable fixture in local testing and follow its status.
+
+Check that the result distinguishes a processing failure from a valid image with no detected issue.
