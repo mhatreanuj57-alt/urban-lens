@@ -11,3 +11,9 @@ Assign a synthetic location and a recognizable test description so the report ca
 Submit one fixture to a local instance backed by MinIO. Record the returned report identifier.
 
 Compare the linked storage object against the original file. Avoid publishing temporary signed links.
+
+## Observe queue transitions
+
+With a local worker available, record the report state before submission and after processing.
+
+Match worker activity to the report identifier to separate queue delay from detection time.
