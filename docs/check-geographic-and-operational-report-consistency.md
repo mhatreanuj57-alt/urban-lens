@@ -11,3 +11,9 @@ A marker far outside the expected region warrants checking coordinate order befo
 Submit two local examples of the same staged issue from nearby locations.
 
 Review grouping and confirm both source records remain traceable even when shown as one recurring issue.
+
+## Check distant lookalikes
+
+Use similar road images with widely separated synthetic locations.
+
+Compare grouping decisions with the nearby pair. Record any grouping based solely on visual similarity.
